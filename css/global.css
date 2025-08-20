@@ -1,0 +1,39 @@
+
+/* Revomendo estilos pré aplicados */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* INPUT componente */
+input { 
+    padding: 5px;           /* espaçamento interno */
+    border-radius: 8px;      /* bordas arredondadas */
+    font-size: 16px;         /* tamanho da fonte */
+    outline: none;           /* tira o contorno padrão do navegador */
+    border: 1px solid var(--secondary-color); 
+}
+
+input:focus {
+  border: 1px solid var(--primary-color);      /* muda a cor da borda */
+}
+
+/* BUTTON componente */
+button {
+    background-color: var(--primary-color);
+    height: 30px;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+button:hover {
+    border: 1px solid var(--secondary-color);
+    cursor: pointer;
+}
+
+body {
+    background-color: var(--background-color);
+}

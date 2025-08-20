@@ -1,0 +1,30 @@
+:root {
+    --color-conifer-50: #f8fde8;
+    --color-conifer-100: #effbcc;
+    --color-conifer-200: #def79f;
+    --color-conifer-300: #c7ee68;
+    --color-conifer-400: #afe23c;
+    --color-conifer-500: #8fc71b;
+    --color-conifer-600: #6e9f11;
+    --color-conifer-700: #547912;
+    --color-conifer-800: #446014;
+    --color-conifer-900: #3a5116;
+    --color-conifer-950: #1d2d06;
+
+    --color-fuscous-gray-50: #f6f6f6;
+    --color-fuscous-gray-100: #e7e7e7;
+    --color-fuscous-gray-200: #d1d1d1;
+    --color-fuscous-gray-300: #b0b0b0;
+    --color-fuscous-gray-400: #888888;
+    --color-fuscous-gray-500: #6d6d6d;
+    --color-fuscous-gray-600: #5d5d5d;
+    --color-fuscous-gray-700: #4e4e4e;
+    --color-fuscous-gray-800: #454545;
+    --color-fuscous-gray-900: #3d3d3d;
+    --color-fuscous-gray-950: #262626;
+
+
+    --primary-color: var(--color-conifer-500);
+    --secondary-color: var(--color-fuscous-gray-400);
+    --background-color: var(--color-fuscous-gray-50);
+}
